@@ -1,0 +1,108 @@
+{
+    "auth": {
+        "login": "Login",
+        "usernamePlaceholder": "Username",
+        "passwordPlaceholder": "Password",
+        "noAccountRegister": "Don't have an account? Register →",
+        "loginError": "Login error",
+        "checkCredentialsMsg": "Incorrect username or password. Please try again.",
+
+        "register": "Register",
+        "registrationSuccessful": "Registration successful!",
+        "registrationError": "Registration error",
+        "haveAccountLogin": "Already have an account? Log in",
+        "usernameTakenMsg": "Username already taken. Try again.",
+        "loginRedirectionMsg": "You will be redirected to the Login screen."
+    },
+
+
+    "home": {
+        "title": "Available Games",
+        "subtitle": "Choose Your Favourite",
+        "details": "Details",
+        "play": "PLAY",
+        "gameDescription": "Description",
+        "gamePointRules": "Point rules",
+        "unknownUrl": "We don't know how to open this URL:"
+    },
+
+
+    "tabs": {
+        "home": "Home",
+        "scoreboard": "Scoreboard",
+        "settings": "Settings"
+    },
+
+
+    "games": {
+        "congratulations": "Congratulations",
+        "points": "points",
+        "finalScore": "Final score",
+        "playAgain": "Play Again",
+        "score": "Score",
+        "time": "Time",
+        "startGame": "Start Game",
+        "yes": "Yes",
+        "no": "No",
+        "incorrect": "Incorrect",
+        "tryAgain": "Try again",
+        "gameOver": "Game Over",
+
+        "memoryMatch": "Memory match",
+        "memoryMatchShortDescription": "Test your memory!",
+        "memoryMatchDescription": "Find and collect pairs of matching cards by remembering their positions. Cards are laid face down, and players flip two at a time. If they match, the pair is kept; if not, cards are flipped back. The player with the most pairs wins.",
+        "memoryMatchPointRules": "+1 point per matched pair. +2 points for consecutive matches (streaks). -0.5 points per missed flip.",
+        "memoryMatchWin": "You've matched all pairs!",
+
+        "anagram": "Anagrams",
+        "anagramsGame": "Anagrams Game",
+        "anagramCheck": "Check",
+        "anagramSkip": "Skip",
+        "anagramShortDesription": "A classic thinking game.",
+        "anagramDescription": "An anagram is a word or phrase formed by rearranging the letters of a different word or phrase. As a player, you have the task of forming these words or phrases!",
+        "anagramPointRules": "Correct word +10 points. Incorrect words -2 points.",
+        "anagramResetGame": "Reset Game",
+        "anagramWinner": "Winner",
+        "anagramDraw": "Draw!",
+        "anagramNextPlayer": "Next player",
+        "anagramStartScreenTitle": "Unscramble the Words!",
+        "anagramStartScreenHelp": "You'll get scrambled words with its letters. Try to unscramble them as fast as you can before time runs out! You have 60s!",
+        "anagramCorrectWordTitle": "Correct!",
+        "anagramCorrectWordBody": "You got it right!",
+        "anagramFinalScoreIs": "Your final score is:",
+
+        "sudoku": "Sudoku",
+        "sudokuCheck": "Check",
+        "sudokuShortDescription": "Fill the grid!",
+        "sudokuDescription": "In classic Sudoku, the objective is to fill a 9 × 9 grid with digits so that each column, each row, and each of the nine 3 × 3 subgrids that compose the grid (also called 'boxes', 'blocks', or 'regions') contains all of the digits from 1 to 9.",
+        "sudokuPointRules": "+500 points for a completed game. Points are multiplied by difficulty with x1 (Easy), x1.5 (Medium) and x2 (Hard). Keep in mind that enabling Super Check will decrease the points!",
+        "sudokuWin": "Congratulations! You Won!",
+        "sudokuErrorCheck": "There are still some errors.",
+        "sudokuSuperCheck": "Super check",
+        "sudokuSuperCheckQuestion": "Are you sure you want to activate \"Super Check\"? You will be able to see the correct numbers on checking, but gain decreased points. Continue?"
+
+    },
+
+
+    "settings": {
+        "languageSelection": "Language Selection",
+        "english": "English",
+        "serbian": "Serbian",
+        "logout": "Logout"
+    },
+
+
+    "scoreboard": {
+        "selectGame": "Select a game",
+        "search": "Search criteria",
+        "rank": "Rank",
+        "username": "Username",
+        "points": "Points",
+        "searchPlaceholder": "e.g. username, points...",
+        "tableNumberOfLabel": "of",
+        "tableRowsPerPageLabel": "Rows per page",
+        "noPlayersFound": "No players found"
+    }
+
+
+}

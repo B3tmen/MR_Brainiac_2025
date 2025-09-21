@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "brainiac",
+    "slug": "brainiac",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/images/brain-splash-icon.png",
+    "scheme": "brainiac",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "org.unibl.etf.brainiac",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/brain-splash-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./src/assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/assets/images/brain-splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-sqlite",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b82d2090-17ff-4289-aae0-7029dd5cf8c1"
+      }
+    },
+    "owner": "sokookolovo"
+  }
+}

@@ -1,0 +1,102 @@
+{
+    "auth": {
+        "login": "Prijava",
+        "usernamePlaceholder": "Korisničko ime",
+        "passwordPlaceholder": "Lozinka",
+        "noAccountRegister": "Nemate nalog? Registrujte se →",
+        "loginError": "Greška prilikom prijave",
+        "checkCredentialsMsg": "Pogrešno korisničko ime ili lozinka. Molimo Vas da pokušate ponovo.",
+        
+        "register": "Registracija",
+        "registrationSuccessful": "Registracija uspješna!",
+        "registrationError": "Greška prilikom registracije",
+        "haveAccountLogin": "Već imate nalog? Prijavite se",
+        "usernameTakenMsg": "Ovo korisničko ime je zauzeto. Pokušajte ponovo.",
+        "loginRedirectionMsg": "Bićete preusmjereni na stranicu za prijavu."
+    },
+
+    "home": {
+        "title": "Dostupne Igre",
+        "subtitle": "Izaberite Vašu omiljenu",
+        "details": "Detalji",
+        "play": "IGRAJ",
+        "gameDescription": "Opis",
+        "gamePointRules": "Način bodovanja",
+        "unknownUrl": "Ne znamo kako da otvorimo ovaj URL:"
+    },
+
+    "tabs": {
+        "home": "Početna",
+        "scoreboard": "Rezultati",
+        "settings": "Podešavanja"
+    },
+
+    "games": {
+        "congratulations": "Svaka čast",
+        "points": "poena",
+        "finalScore": "Konačni rezultat",
+        "playAgain": "Igraj ponovo",
+        "score": "Rezultat",
+        "time": "Vrijeme",
+        "startGame": "Započni Igru",
+        "yes": "Da",
+        "no": "Ne",
+        "incorrect": "Netačno",
+        "tryAgain": "Pokušajte ponovo!",
+        "gameOver": "Kraj igre",
+
+        "memoryMatch": "Igra memorije",
+        "memoryMatchShortDescription": "Testiraj svoju memoriju!",
+        "memoryMatchDescription": "Pronađite i sakupite parove odgovarajućih karata pamteći njihove položaje. Karte se polažu licem nadole, a igrači okreću po dvije odjednom. Ako se poklapaju, par se zadržava; ako se ne poklapaju, karte se vraćaju na stranu. Igrač sa najviše parova pobjeđuje.",
+        "memoryMatchPointRules": "+1 poen po uparenom paru. +2 poena za uzastopne parove (nizove). -0.5 poena po promašenom okretanju.",
+        "memoryMatchWin": "Uparili ste sve parove!",
+
+        "anagram": "Anagrami",
+        "anagramsGame": "Igra Anagrama",
+        "anagramCheck": "Provjera",
+        "anagramSkip": "Sljedeća",
+        "anagramShortDesription": "Klasična igra razmišljanja.",
+        "anagramDescription": "Anagram je riječ ili fraza nastala preuređivanjem slova druge riječi ili fraze. Kao igrač, imate zadatak da formirate ove riječi ili fraze!",
+        "anagramPointRules": "Tačna riječ +10 poena. Netačne riječi -2 poena.",
+        "anagramResetGame": "Reset Game",
+        "anagramStartScreenTitle": "Dešifruj reči!",
+        "anagramStartScreenHelp": "Dobićete pomiješane riječi sa svojim slovima. Pokušajte da ih što brže prerasporedite prije nego što vrijeme istekne! Imate 60s!",
+        "anagramCorrectWordTitle": "Bravo!",
+        "anagramCorrectWordBody": "Pogodili ste riječ!",
+        "anagramFinalScoreIs": "Vaš konačni rezultat je:",
+
+        "sudoku": "Sudoku",
+        "sudokuCheck": "Provjera",
+        "sudokuShortDescription": "Ispunite mrežu!",
+        "sudokuDescription": "U klasičnom sudokuu, cilj je popuniti mrežu dimenzija 9 × 9 ciframa tako da svaka kolona, svaki red i svaka od devet podmreža dimenzija 3 × 3 koje čine mrežu (takođe nazvane 'kutije', 'blokovi' ili 'regioni') sadrže sve cifre od 1 do 9.",
+        "sudokuPointRules": "+500 poena za završenu igru. Poeni se množe sa težinom i to: x1 (Lako), x1,5 (Srednje) i x2 (Teško). Imajte na umu da će omogućavanje Super provjere znatno smanjiti poene!",
+        "sudokuWin": "Čestitamo! Pobijedili ste!",
+        "sudokuErrorCheck": "I dalje postoje brojevi na pogrešnim pozicijama.",
+        "sudokuSuperCheck": "Super provjera",
+        "sudokuSuperCheckQuestion": "Da li ste sigurni da želite da aktivirate \"Super provjeru\"? Moći ćete da vidite tačne brojeve prilikom provjere, ali ćete dobijati manje poena. Da li želite da nastavite?"
+    },
+
+
+    "settings": {
+        "languageSelection": "Izbor jezika",
+        "english": "Engleski",
+        "serbian": "Srpski",
+        "logout": "Odjava"
+    },
+
+    "scoreboard": {
+        "selectGame": "Izaberite igru",
+        "search": "Pretraga",
+        "rank": "Rang",
+        "username": "Korisničko ime",
+        "points": "Bodovi",
+        "searchPlaceholder": "npr. korisničko ime, bodovi...",
+        "tableNumberOfLabel": "od",
+        "tableRowsPerPageLabel": "Redovi po stranici",
+        "noPlayersFound": "Trenutno nema igrača za prikazati"
+    },
+
+    "test": {
+        "t": "Ovo je test"
+    }
+}
